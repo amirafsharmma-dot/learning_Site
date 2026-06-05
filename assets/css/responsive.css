@@ -1,0 +1,445 @@
+@media only screen and (max-width: 1024px) {
+  body {
+    width: 100%;
+    transition: all 1s ease;
+  }
+
+  button {
+    font-size: 1.1rem;
+  }
+
+  p {
+    color: gray;
+    font-size: 1.2rem;
+    font-weight: 500;
+  }
+
+  /*nav________________________________________*/
+  .container {
+    padding-top: 2rem;
+  }
+
+  .nav--logo,
+  .login--btn {
+    margin: 0 1rem;
+  }
+
+  .login--btn button:nth-child(1) {
+    display: none;
+  }
+
+  .login--btn button:nth-child(2) {
+    display: initial;
+  }
+
+  /*hero_______________________________________*/
+
+  #herosection {
+    height: fit-content;
+  }
+
+  .hero--container {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  .right--box {
+    width: 100%;
+    padding-top: 2rem;
+  }
+
+  .left--box {
+    width: 100%;
+  }
+
+  .left--box img {
+    position: relative;
+    left: 0;
+    bottom: 0;
+    border-radius: 0;
+    width: 100%;
+  }
+
+  .hero--text h1 {
+    width: 100%;
+
+  }
+
+  .hero--text p:nth-child(2) {
+    width: 90%;
+  }
+
+
+  /*mk_________________________________________*/
+
+  .compani--name h2 {
+    margin: 0 auto 1.5rem;
+  }
+
+  .mk {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 1.62rem;
+    width: 90%;
+  }
+
+  /*videoBox___________________________________*/
+
+  .toper {
+    margin: 0 1rem 3rem;
+  }
+
+  .video--boxers {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1%;
+    margin-bottom: 3rem;
+  }
+
+  .card--box {
+    width: 90%;
+    border-radius: .8rem;
+    box-shadow: 1px 1px 5px lightgray;
+    padding-bottom: .5rem;
+    position: relative;
+    margin: 0 auto 5%;
+  }
+
+  .card--box hr {
+    margin: 1rem 0;
+  }
+
+  .price {
+    padding: .2rem .4rem;
+  }
+
+  /*__________________________________________*/
+
+  .cont {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+  }
+
+  .cont hr {
+    width: 80%;
+    margin: 1.5rem auto;
+  }
+
+  .text span {
+    margin-right: 1rem;
+  }
+
+  /*__________________________________________*/
+
+  .box--grid {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .text--heder {
+    width: 100%;
+  }
+
+  .text--heder h2 {
+    margin-bottom: 1rem;
+  }
+
+  .box--img img {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+
+  .box--btn {
+    width: 100%;
+
+  }
+
+  .box--btn button {
+    width: 100%;
+    /* padding: 1rem 0; */
+  }
+
+  /*________________________________________*/
+
+  .coment--container {
+    height: fit-content;
+    padding: 2rem 0;
+  }
+
+  .coment--container img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .user--profile {
+    align-items: center;
+  }
+
+  /*________________________________________*/
+
+  .teacher--box {
+    width: 100%;
+  }
+
+  .img--card {
+    display: flex;
+    align-items: center;
+    /* text-align: start; */
+    /* margin-bottom: 1rem; */
+  }
+
+  .card--txt {
+    text-align: start;
+  }
+  .name--img {
+    margin-right: .5rem;
+  }
+
+  .name--img h3 {
+    margin-bottom: 0.3rem;
+  }
+
+  .card--txt hr {
+    display: none;
+  }
+
+  .cantainer--card {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 90%;
+  }
+
+  /*______________________________________________*/
+
+  .endbox--cont {
+    flex-direction: column;
+    margin-bottom: 5rem;
+  }
+
+  /*_____________________________________________*/
+
+  .footer--cont {
+    gap: 1rem;
+    flex-direction: column;
+    margin-right: 1.2rem;
+  }
+
+  .box--center a {
+    width: fit-content;
+  }
+
+  .footer--cont h3 {
+    margin-bottom: .3rem;
+  }
+
+  .txt--ending {
+    margin: 1.2rem;
+  }
+
+  .img--ending img {
+    width: 35px;
+  }
+}
+
+/*_________________________________________________________________________*/
+
+@media only screen and (max-width: 768px) {
+  .container {
+    display: flex;
+    /* flex-direction: row; */
+    /* padding: 1rem; */
+  }
+
+  .nav--logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .nav--items {
+    flex-direction: column;
+    gap: .7rem;
+  }
+
+
+
+  #closeBtn,
+  #openBtn {
+    display: initial;
+  }
+
+  #closeBtn {
+    width: fit-content;
+    margin: .5rem -.1rem 0 0;
+  }
+
+  .toggleNav {
+    transform: translateX(100%);
+  }
+
+  .container div:nth-child(2) {
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 60%;
+    height: 100%;
+    background-color: #fff;
+    transition-duration: 0.3s;
+    z-index: 10;
+    padding-right: 1rem;
+  }
+
+  .nav--dropdown {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .nav--dropdown a {
+    display: flex;
+  }
+
+  .hidden {
+    display: none;
+  }
+
+  .hidden2 {
+    display: none;
+  }
+
+  #navtxtjs,
+  #navtxtjs2 {
+    margin-top: 0.5rem;
+    line-height: 1.5;
+  }
+
+
+  .dropbox {
+    display: none;
+  }
+
+  #openBtn {
+    display: flex;
+  }
+}
+
+
+/*_________________________________________________________________________*/
+
+@media only screen and (max-width: 480px) {
+
+  body {
+    margin-bottom: 4rem;
+  }
+
+  #drawer {
+    display: none;
+  }
+
+  #openBtn {
+    display: none;
+  }
+
+  .nav--mobile {
+    display: initial;
+    position: fixed;
+    background-color: rgba(245, 245, 245, .8);
+    bottom: 2%;
+    right: 50%;
+    transform: translateX(50%);
+    width: 90%;
+    display: flex;
+    justify-content: space-evenly;
+    padding: .8rem .4rem;
+    border-radius: 50px;
+    z-index: 6;
+  }
+
+  .nav--mobile a {
+    font-size: 1.1rem;
+    font-weight: bold;
+  }
+  .video--boxers {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 0;
+    margin-bottom: 0;
+  }
+
+  .txt--ending {
+    margin: 1rem;
+    flex-direction: column;
+  }
+
+  .img--ending img {
+    width: 40px;
+    margin: 1.5rem auto 1rem;
+  }
+
+  button {
+    font-size: 1.2rem;
+  }
+
+  .img--card {
+    display: initial;
+  }
+
+  .img--card img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .teach--card p {
+    margin-top: 1rem;
+    text-align: center;
+  }
+
+
+  .right--box {
+    overflow: hidden;
+  }
+
+  .hero--text {
+    margin-right: 100%;
+    transition: margin 1s ease;
+  }
+
+  .hero--text.visible {
+    margin: 0;
+  }
+
+
+
+  .left--box {
+    background: none;
+    overflow: hidden;
+  }
+
+  .hero-img {
+    margin-right: -100%;
+    transition: margin 1s ease;
+  }
+  
+  .hero-img.visible {
+    margin: 0;
+  }
+
+
+
+
+  .card--box {
+    overflow: hidden;
+  }
+
+  .product-image {
+    margin-right: 100%;
+    transition: margin 1s ease-in-out;
+  }
+
+  .product-image.visible {
+    margin-right: 0;
+  }
+}
